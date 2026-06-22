@@ -10,7 +10,7 @@ Lua (intermediate), Python (beginner)
 
 ### Projects
 #### Created Roblox Analytic Dashboard
-- Coded in google app script, calling roblox API of seletcted game, restriving data and displaing it into graphics.
+- Coded in google app script, calling roblox API of seletcted game, receiving data and displaing it into graphics.
 
 #### Soon...
 
